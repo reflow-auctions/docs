@@ -133,7 +133,18 @@ Whether a status, template or stock change pauses the auction depends on your [A
 
 An event can't finish, and can't be archived, while any of its auctions is paused. To keep a forgotten paused auction from holding an event open, Reflow Auctions cancels paused auctions automatically after a timeout.
 
-The timeout starts when a paused auction begins blocking the event from closing: when the event's other auctions have ended and its estimated end time has passed. When it runs out, the auction is canceled, and the activity log records that it was canceled automatically.
+The timeout starts when a paused auction begins blocking the event from closing: when the event's other auctions have ended and its estimated end time has passed. If the auction was paused later than that, the timeout starts when it was paused.
+
+For example, with the default timeout of 24 hours, an event's estimated end time is Monday at 6 pm, and its last running auction ends at 8 pm. A paused auction in that event is canceled on Tuesday at about 8 pm, unless you resume or cancel it first.
+
+### What happens when a paused auction is auto-canceled
+
+- The auction status changes to **Canceled**, and it moves to the **Canceled** tab.
+- The activity log records that the auction was canceled automatically because it stayed paused and kept the event from closing for the **Cancellation timeout**.
+- You receive a **Paused auction automatically canceled** notification listing the affected auctions.
+- Buyers can no longer buy the item through that auction, even if it's already in their cart, and open offers on it expire.
+- The product is released, as with any canceled auction. Your [Auction automation](/automation/auction-automation) settings decide its status and template afterwards.
+- Once no other auctions are blocking it, the event finishes and can be archived.
 
 ### Change the cancellation timeout
 
@@ -144,6 +155,8 @@ In Reflow Auctions, go to **Settings** and select **Automation**.
 #### 2. Set the Cancellation timeout
 
 In **Auto-cancel paused auctions**, enter the **Cancellation timeout** in whole hours, from 1 to 168 hours (7 days). The default is 24 hours.
+
+![Automation settings with the Auto-cancel paused auctions section and a Cancellation timeout of 3 hours](/img/docs/managing-auctions/pausing-auctions-4.png)
 
 #### 3. Save your changes
 
