@@ -102,7 +102,7 @@ Archive events you've finished working with to keep your **Events** list focused
 You can archive an event when both of these are true:
 
 - The event's estimated end time has passed.
-- The event has no **Scheduled** or **Running** auctions.
+- The event has no **Scheduled**, **Running** or **Paused** auctions.
 
 If either condition isn't met, the app shows a **Cannot archive** message explaining why.
 

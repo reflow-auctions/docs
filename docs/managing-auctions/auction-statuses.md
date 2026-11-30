@@ -57,6 +57,16 @@ The auction ended early because a buyer completed the purchase using **Buy It No
 
 ### Other Statuses
 
+#### Paused
+
+Bidding on the auction is temporarily stopped, either by an admin or automatically after a change to its product.
+
+- Buyers can't place bids until the auction is resumed
+- Existing bids and reserved inventory are kept
+- When resumed, the auction returns to **Scheduled** or **Running**
+
+See [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions).
+
 #### Draft
 
 The auction has been created but is not published yet.
@@ -73,7 +83,7 @@ The auction was manually canceled before completion.
 - No order is created
 - Buyers can no longer interact with the auction
 
-An auction is cancelled automatically if certain system validations are triggered while it is running. For example, this can happen if its product is set to Draft or Unlisted, or if the product is sold through another channel.
+An auction can also be paused or canceled automatically if its product changes while the auction is live, for example if the product is set to Draft or Unlisted or runs out of stock. What happens depends on your [Auction automation](/automation/auction-automation) settings. A paused auction that keeps its event from closing is canceled after the **Cancellation timeout**.
 
 :::note
 

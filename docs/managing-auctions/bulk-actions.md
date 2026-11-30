@@ -19,6 +19,7 @@ After selecting multiple auctions, you can apply actions such as:
 
 - Set auctions as **Active**
 - Set auctions as **Canceled**
+- **Pause** or **Resume** auctions. See [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions)
 - Edit the **starting bid**
 - Edit the **bid increment**
 - Edit the **start date** or **end date**
