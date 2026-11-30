@@ -28,6 +28,7 @@ sections:
       - auction-list-filters
       - auction-statuses
       - bulk-actions
+      - pausing-auctions
       - canceling-auctions
       - relisting-auctions
       - activity-logs
