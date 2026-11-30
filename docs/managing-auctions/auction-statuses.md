@@ -5,7 +5,7 @@ description: "Learn what each auction status means, from setup to completion, so
 
 An auction’s status shows where it is in the bidding lifecycle, from setup to completion. These labels help admins quickly understand whether an auction is upcoming, live, completed, sold early, or no longer active.
 
-Statuses update automatically based on the auction’s schedule, or manually when an admin cancels or saves an auction as a draft.
+Statuses update automatically based on the auction’s schedule, or manually when an admin pauses, resumes, cancels or saves an auction as a draft.
 
 ![image](/img/docs/managing-auctions/auction-statuses-1.png)
 
@@ -127,12 +127,16 @@ An auction stays **Scheduled** until the configured start date and time are reac
 
 No. An auction can be **Finished** with or without a sale, depending on whether a valid bid was placed before the auction ended.
 
+### Why is my auction Paused?
+
+An admin paused it, or it was paused automatically because its product changed during the auction. Check the auction's [Activity log](/managing-auctions/activity-logs) for the reason, then resume it. See [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions).
+
 ### What happens when an auction is Canceled?
 
 A canceled auction is stopped either manually by an admin or automatically by the system. No winner is assigned and no order is created.
 
 :::tip
 
-If you are checking whether buyers should be able to bid, look for the **Running** status first. If the auction is **Draft**, **Scheduled**, **Finished**, or **Canceled**, bidding is not active.
+If you are checking whether buyers should be able to bid, look for the **Running** status first. If the auction is **Draft**, **Scheduled**, **Paused**, **Finished**, or **Canceled**, bidding is not active.
 
 :::

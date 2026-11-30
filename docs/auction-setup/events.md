@@ -60,6 +60,8 @@ An event is considered finished only when both of these conditions are true:
 - The estimated end time has passed.
 - All auctions within the event have ended.
 
+A **Paused** auction keeps the event open until it's resumed and ends, or is canceled. If you don't resume or cancel it, Reflow Auctions cancels it automatically after the **Cancellation timeout** (24 hours by default) so the event can finish. See [Auto-cancel paused auctions](/managing-auctions/pausing-auctions#auto-cancel-paused-auctions).
+
 ### Editing and deleting events
 
 After an event is created, you can still make limited changes depending on its status.
