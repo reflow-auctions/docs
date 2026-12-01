@@ -53,6 +53,8 @@ The confirmation window explains that cancellation is final and asks you to sele
 | Suspicious activity detected |
 | Other reason |
 
+![Cancel 1 auction? window saying cancellation is final, with the list of reasons, Auction created in error selected, and Keep auction and Cancel auction buttons](/img/docs/managing-auctions/canceling-auctions-1.png)
+
 #### 4. Confirm the cancellation
 
 Click **Cancel auction**. The auction is marked as **Canceled** immediately. To close the window without canceling, click **Keep auction**.
