@@ -133,7 +133,7 @@ Once the app is installed, use the Dashboard to track your free-auction allowanc
 
 ### Track your first 50 free auctions
 
-![Dashboard with the Your first 50! card showing 5 of 50 free auctions used, a progress bar and a Subscribe link, above the Quick setup guide](/img/docs/quick-start/installation-2.png)
+![Dashboard with the Your first 50! card showing 0 of 50 free auctions used and a Subscribe link, above the Configure the app and Launch and manage your auctions setup cards](/img/docs/quick-start/installation-2.png)
 
 Your first 50 published auctions are free. You aren't charged usage fees for them, even when they end with bids and sell.
 
@@ -191,29 +191,46 @@ If you subscribe before you've used all 50, your remaining free auctions stay fr
 
 ### Complete the Quick setup guide
 
-The **Quick setup guide** appears on the Dashboard and tracks your progress through 11 setup tasks:
+The Dashboard guides you from installation to your first published event in two cards: **Configure the app** with the required steps, and **Launch and manage your auctions** with the next steps. Each task has a button that opens the right app page or Shopify setting, and is marked complete when you finish it.
 
-1. **Enable app embed** — Turn on the Reflow Auctions app embed in your live theme.
-2. **Add User’s Auctions page** — Give customers a page where they can view and manage auctions they have participated in.
-3. **Add Auctions Cart page** or **Add Items Summary page** — Add the customer page used by your store's checkout configuration to a storefront menu.
-4. **Add Auctions page** — Add the Auctions page to your storefront menu so customers can see all running and scheduled auctions in one place.
-5. **Review global bidding settings** — Configure your store-wide bidding rules and preferences.
-6. **Review checkout settings** — Configure invoices, buyer’s fees, and payment preferences.
-7. **Create your first event** — Create the event that will group your auctions.
-8. **Add products to your event** — Select products and configure their auction schedules, rules, and purchase options.
-9. **Customize auction widget** — Adjust the widget layout and colors to match your storefront.
-10. **Publish your first event** — Publish an auction to activate its event.
-11. **Monitor auction outcomes** — Open Event Analytics to review auction activity and results.
+#### Configure the app
 
-:::note
+These steps are required so auctions work on your storefront. The card shows your progress, for example **2 of 3 tasks complete**.
 
-The third task depends on your store configuration. The guide displays either **Auctions Cart** or **Items Summary**.
+| Task | What to do |
+|---|---|
+| **Enable app embed** | Turn on the Reflow Auctions app embed in your live theme so auction widgets appear on your collection and auction product pages. |
+| **Add User’s Auctions page** | Add the page where bidders track their bids, won auctions and invoices to your storefront menu. |
+| **Add Auctions Cart page** or **Add Items Summary page** | Add the page your store's checkout setup uses to your storefront menu. The guide shows only one of them. |
 
-:::
+When all three are done, the card shows **Completed** and *All required steps are done. Auctions can now run on your storefront.*
 
-Select a task to view its instructions and open the relevant app page or Shopify setting. Some later tasks require you to create an event first. The progress bar and completed-task count update as you finish the setup actions.
+#### Launch and manage your auctions
 
-You can collapse the guide, hide it for the current session with **Remind me later**, or dismiss it. If you dismiss it, you can reopen it from **Settings**.
+This card is marked **Next steps** and is collapsed at first. Click **Show 8 steps** to open it.
+
+| Task | What to do | Button |
+|---|---|---|
+| **Add Auctions page** | Show all live and upcoming auctions on one storefront page. | **Add page** |
+| **Review global bidding settings** | Check bid increments, time extensions and bidder rules. | **Review** |
+| **Review checkout settings** | Choose how winners pay for the items they win. | **Review** |
+| **Create your first event** | Group auctions that share a start and end time. | **Create event** |
+| **Add products to your event** | Choose products and set starting prices. | **Add products** |
+| **Customize auction widget** | Match the bidding widget to your theme. | **Customize** |
+| **Publish your first event** | Make the event visible to bidders. | **View event** |
+| **Monitor auction outcomes** | Track winners, sales and unpaid invoices. | **View analytics** |
+
+![Configure the app card with 2 of 3 tasks complete and the Add Items Summary page task open, above the expanded Launch and manage your auctions card listing its 8 steps](/img/docs/quick-start/installation-4.png)
+
+Until you create an event, **Add products to your event**, **Publish your first event** and **Monitor auction outcomes** show *Create an event first to continue with this step.*
+
+When every task is done, both cards show **Completed**.
+
+![Configure the app and Launch and manage your auctions cards, both marked Completed, with every task checked](/img/docs/quick-start/installation-5.png)
+
+#### Hide the guide
+
+Use the arrow on a card to collapse or expand it. From the **⋯** menu on **Configure the app**, select **Remind me later** to hide the guide for now, or **Dismiss** to remove it. If you dismiss it, you can reopen it from **Settings**.
 
 ### Next steps
 
