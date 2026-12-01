@@ -11,7 +11,7 @@ The Dashboard shows high-level results across your events and auctions. For item
 
 :::
 
-![Dashboard showing revenue cards, bidder metrics, event totals, and auction status summaries](/img/docs/analytics-reporting/dashboard-1.png)
+![Dashboard with completed setup cards, Overview revenue, activity and bidder metrics, Events counts, and Auctions counts including Paused](/img/docs/analytics-reporting/dashboard-1.png)
 
 ## Use the Dashboard
 
@@ -81,7 +81,9 @@ The auction status section helps you monitor where inventory sits in the auction
 - **Active**: Auctions currently available in an active event.
 - **Scheduled**: Auctions prepared to go live later.
 - **Running**: Auctions actively accepting bids.
-- **Finished**: Auctions that have ended.
+- **Paused**: Auctions where bidding is temporarily stopped until they're resumed. See [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions).
+- **Completed**: Auctions that have ended, including sold ones.
+- **Sold**: Completed auctions that were sold early, for example through **Buy It Now**.
 - **Canceled**: Auctions that were stopped before completion.
 - **Draft**: Auctions that have been created but are not yet published.
 
