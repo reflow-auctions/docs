@@ -245,7 +245,7 @@ Use the arrow on a card to collapse or expand it. From the **⋯** menu on **Con
 
 - **[Auction automation](/automation/auction-automation)**
 
-  Automatically manage Shopify product statuses and auction product templates.
+  Set the built-in rules for auction products' Shopify status and theme template.
 
 - **[Creating Events](/auction-setup/events)**
 

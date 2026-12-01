@@ -1,19 +1,19 @@
 ---
 title: "Auction automation"
-description: "Automatically manage Shopify product statuses and product templates as auctions and invoices progress."
+description: "Set the built-in rules Reflow Auctions applies to auction products: their Shopify status and theme template during and after an auction, and what happens when they change."
 ---
 
-Use the **Auction automation** settings to control how Reflow Auctions updates Shopify products during the auction lifecycle. You can automate product statuses, apply an auction-specific product template, or manage either setting manually.
+Reflow Auctions applies **Built-in rules** to every auction product. They keep a product from being hidden or changed while bidding or payment is in progress, which could break bids or invoices. You can adjust the rules, but you can't turn them off.
 
-![Automation settings showing Auction product status and Auction product template](/img/docs/settings/auction-automation-1.png)
+![Built-in rules in Settings > Automation with rules for while Reflow manages the product, the Exceptions, and when Reflow stops managing the product](/img/docs/settings/auction-automation-1.png)
 
 :::note
 
-If the **Auction automation** section does not appear in your settings, this functionality is not currently enabled for your store.
+If **Built-in rules** don't appear in **Settings > Automation**, they aren't enabled for your store yet.
 
 :::
 
-## Open Auction automation settings
+## Open the built-in rules
 
 #### 1. Open Reflow Auctions
 
@@ -25,61 +25,85 @@ Select **Settings** from the app navigation.
 
 #### 3. Select Automation
 
-Select **Automation** from the Settings menu. The **Auction automation** section contains the **Auction product status** switch and **Auction product template** selector.
+Select **Automation**. **Built-in rules** is the first section on the page.
 
-## Auction product status
+#### 4. Save your changes
 
-The **Auction product status** setting is off by default. Turn it on to let Reflow Auctions update the Shopify product status as its auctions and invoices progress.
+After you change a rule, click **Save** in the save bar at the top of the page.
 
-| Auction or invoice state | Shopify product status |
+The rules are grouped into three parts. Each one has a **Condition** and an **Action**. Actions with a lock icon are fixed and can't be changed.
+
+## While Reflow manages the product
+
+Reflow manages a product from when it's added to an auction until the auction is completed and fully paid.
+
+| Action | What it does |
 |---|---|
-| A new auction starts and the product is available | **Active** |
-| An auction invoice is open | **Unlisted** |
-| The product is unsold, or its invoice is cancelled or expires | **Draft** |
+| **Set product status to Active** | The product is set to **Active** in Shopify. This action is fixed. |
+| **Set product theme template to** | The theme template the product uses during the auction. |
 
-Turn this setting off if you want to manage product statuses yourself in Shopify. Turning it off stops Reflow Auctions from making future automatic status changes; review the current product status in Shopify and update it manually when needed.
+### Choose the product theme template
+
+Open the **Set product theme template to** list and pick a template from your live theme, or **None (not recommended)**.
+
+![Set product theme template to list open, showing templates from the live theme and None (not recommended) selected](/img/docs/settings/auction-automation-2.png)
+
+- **A template:** while the auction runs, products use this template. If it includes the Reflow app blocks, the list shows **Includes Reflow app blocks**. If it shows **No Reflow app blocks**, Reflow adds the auction widget to the template automatically. Click **Add blocks in theme editor** to choose where the widget appears.
+- **None (not recommended):** each product keeps its own template, and Reflow adds the auction widget to it automatically. Where the widget appears depends on your theme, so it may not fit every layout. Click **Set up a template in theme editor** to create a template with the auction block.
+
+:::tip
+
+We recommend a template with the Reflow auction block, so the auction widget appears exactly where you want it on every auction product.
+
+:::
+
+You need permission to manage themes to change the template. Without it, the section shows *You need permission to manage themes to change this setting.*
+
+If the selected template is removed from your live theme, a warning asks you to select another template.
+
+## Exceptions
+
+**Exceptions** decide what happens when a product is changed during an auction, in Shopify admin or another app.
+
+| Condition | Action | Options |
+|---|---|---|
+| **If product status or product theme template is changed** | **Pause the auction** (default) | **Pause the auction** or **Change it back** |
+| **If product goes out of stock** | **Pause the auction** (default) | **Pause the auction** or **Cancel the auction** |
+| **If product is deleted** | **Cancel the auction** | Fixed |
+
+- **Pause the auction:** bidding stops until you fix the product and resume the auction. See [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions#automatic-pauses).
+- **Change it back:** Reflow sets the product's status, and its template if you chose one, back to the rule values. The auction keeps running, and the change is recorded in the auction's activity log.
+- **Cancel the auction:** the auction is canceled. *Cancellation is final and cannot be undone. Canceled auctions cannot be republished.* See [Canceling Auctions](/managing-auctions/canceling-auctions).
+
+### Limit of 5 changes back per hour
+
+If another app or a team member keeps changing the product, Reflow doesn't keep changing it back forever. Reflow changes a product's status or template back at most **5 times within an hour**. If it's changed again after that, Reflow stops changing it back and pauses the auction with the reason **Product kept being changed outside Reflow**.
+
+The auction's activity log says, for example, *Stopped changing the product status back after 5 attempts in 1 hour.* Find what's changing the product, then [resume the auction](/managing-auctions/pausing-auctions#resume-an-auction). Resuming starts the count again.
 
 :::warning
 
-Automatic status changes affect product availability in Shopify. Review this setting before publishing auctions if another sales process or app also manages your product statuses.
+If another app also manages product statuses or templates, choose **Pause the auction**, or make sure that app leaves auction products alone. Otherwise the two apps keep undoing each other's changes until the auction is paused.
 
 :::
 
-## Auction product template
+## When Reflow stops managing the product
 
-Product-template automation is disabled by default. Use **Auction product template** to choose the product template that identifies products being used for auctions.
+Reflow stops managing a product once:
 
-When a new auction starts, Reflow Auctions applies the selected template to its product so the Auction Widget appears on the product page. The template remains assigned while it is needed for an active auction or open invoice. When it is no longer needed, Reflow Auctions removes the auction template from the product.
+- The auction is canceled, or
+- The auction is completed and any invoice is paid, canceled or expired, or there was no winner.
 
-Select **None (automation disabled)** if you want to assign templates and manage the Auction Widget manually.
+Reflow applies these actions **once**. After that, the product is fully yours again.
 
-Use the view icon beside **Auction product template** to open the selected template in Shopify.
+| Action | Options |
+|---|---|
+| **Set product status to** | **Draft** (default), **Unlisted**, **Active** or **Archived** |
+| **Set product theme template to** | A template from your live theme, or **None** to keep the product's template as it is |
 
-:::note
+## See these rules when publishing
 
-The Reflow Auctions app embed must also be enabled in your live theme. See [App Embed](/theme-setup/app-embed) for setup instructions.
-
-:::
-
-## Change the auction product template
-
-#### 1. Open the template selector
-
-In **Settings > Automation**, open the **Auction product template** selector.
-
-#### 2. Choose a template
-
-Select the product template you want Reflow Auctions to use for auction products. The selector shows templates available in your live Shopify theme.
-
-#### 3. Save your changes
-
-Save the settings. Reflow Auctions applies the selected template to eligible auction products.
-
-If the selected template is later removed from the live theme, the app displays a warning. Select another available template to enable the automation again.
-
-## See these settings when publishing
-
-When you publish auctions, a confirmation window summarizes how these settings will change the products in Shopify. See [Review product changes before publishing](/auction-setup/auctions#review-product-changes-before-publishing).
+When you publish auctions, a confirmation window summarizes how these rules will change the products in Shopify. See [Review product changes before publishing](/auction-setup/auctions#review-product-changes-before-publishing).
 
 ## Auto-cancel paused auctions
 
@@ -87,26 +111,29 @@ The Automation settings also include **Auto-cancel paused auctions**. Set the **
 
 ## Troubleshooting
 
-### Auction automation is not visible
+### Built-in rules aren't visible
 
-The functionality may not be enabled for your store. Continue managing product statuses and templates in Shopify, or contact support to confirm availability.
+The rules may not be enabled for your store yet. Contact support to confirm availability.
 
-### The Auction Widget does not appear
+### The Auction Widget doesn't appear
 
-- Confirm the Reflow Auctions app embed is enabled in the live theme.
-- Confirm an auction product template is selected instead of **None (automation disabled)**.
-- Confirm the selected template still exists in the live theme.
+- Confirm the Reflow Auctions [app embed](/theme-setup/app-embed) is enabled in the live theme.
 - Confirm the product has an active auction.
+- If you selected a template, confirm it still exists in the live theme.
 
-### A product has an unexpected status
+### An auction was paused unexpectedly
 
-Check whether **Auction product status** is enabled, then review the product's auction and invoice state. If the setting is off, manage the product status directly in Shopify.
+Open the auction's activity log to see the reason. If the product's status or template was changed, either change it back and resume the auction, or choose **Change it back** under **Exceptions**. See [Automatic pauses](/managing-auctions/pausing-auctions#automatic-pauses).
+
+### A product has an unexpected status after the auction
+
+Check **When Reflow stops managing the product**. Reflow applies that status once the auction is canceled, or once it's completed and any invoice is closed.
 
 ## Related pages
 
-- **[Installation](/quick-start/installation)**
+- **[Pausing and Resuming Auctions](/managing-auctions/pausing-auctions)**
 
-  Install Reflow Auctions and complete the Quick setup guide.
+  Pause and resume auctions, and fix the product issues that paused them.
 
 - **[App Embed](/theme-setup/app-embed)**
 
