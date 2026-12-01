@@ -67,6 +67,8 @@ Review the **Starting bid**, **Bid increment**, and the **Remaining time** and *
 - Click **Publish** to make the auction active right away.
 - Click **Save as draft** to save it without publishing, so you can review it later.
 
+When you click **Publish**, a **Publish 1 auction?** window may show how the product's status and template will change. Review it and click **Publish** again. See [Review product changes before publishing](/auction-setup/auctions#review-product-changes-before-publishing).
+
 When the auction is created, a confirmation appears. From there, click **View details** to open the auction, **View auction in Reflow Auctions** to open it in the app, or **Done** to close the window.
 
 ![Auction created confirmation saying the auction for The Scream by Edvard Munch has been published, with View auction in Reflow Auctions, View details and Done](/img/docs/products/product-auction-history-3.png)

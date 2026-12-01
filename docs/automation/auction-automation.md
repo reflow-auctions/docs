@@ -77,6 +77,10 @@ Save the settings. Reflow Auctions applies the selected template to eligible auc
 
 If the selected template is later removed from the live theme, the app displays a warning. Select another available template to enable the automation again.
 
+## See these settings when publishing
+
+When you publish auctions, a confirmation window summarizes how these settings will change the products in Shopify. See [Review product changes before publishing](/auction-setup/auctions#review-product-changes-before-publishing).
+
 ## Auto-cancel paused auctions
 
 The Automation settings also include **Auto-cancel paused auctions**. Set the **Cancellation timeout** in hours (24 by default, up to 168) to cancel paused auctions that keep an event from closing. See [Auto-cancel paused auctions](/managing-auctions/pausing-auctions#auto-cancel-paused-auctions).

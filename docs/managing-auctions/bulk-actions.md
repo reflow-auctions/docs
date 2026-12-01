@@ -17,7 +17,7 @@ Bulk actions help you save time when you need to update auction settings across 
 
 After selecting multiple auctions, you can apply actions such as:
 
-- Set auctions as **Active**
+- Set auctions as **Active**. Before publishing, a window may show how the products will change in Shopify. See [Review product changes before publishing](/auction-setup/auctions#review-product-changes-before-publishing)
 - Set auctions as **Canceled**
 - **Pause** or **Resume** auctions. See [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions)
 - Edit the **starting bid**
