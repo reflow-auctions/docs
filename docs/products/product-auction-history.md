@@ -126,8 +126,7 @@ Depending on the auction's status, you can:
 
 - **Publish** a draft auction
 - **Save** your changes
-- **Keep auction** to restore a canceled auction
-- **Cancel auction**, then choose a cancellation reason and confirm
+- **Cancel auction**, then choose a cancellation reason and confirm. Cancellation is final: a canceled auction can't be republished. Click **Keep auction** in the confirmation to close it without canceling. See [Canceling Auctions](/managing-auctions/canceling-auctions)
 - Click **View auction in Reflow Auctions** to open the full auction record
 
 ## Related pages

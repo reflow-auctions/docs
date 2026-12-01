@@ -127,7 +127,7 @@ The event moves to the **Archived** tab on the **Events** page, and the archive 
 ### What changes when an event is archived
 
 - The event no longer appears in the active Events lists. Find it in the **Archived** tab.
-- The event's page becomes read-only. You can't edit or delete its auctions or re-publish canceled auctions until you unarchive it.
+- The event's page becomes read-only. You can't edit or delete its auctions until you unarchive it.
 - The event can't be selected when you create new auctions.
 - Its data still counts in analytics, and archived events are counted on the [Dashboard](/analytics-reporting/dashboard).
 

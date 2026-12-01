@@ -3,7 +3,13 @@ title: "Canceling Auctions"
 description: "Cancel any scheduled or running auction at any time, even after bids are placed. Learn what happens to bids and bidders when you cancel."
 ---
 
-You can cancel any **Scheduled** or **Running** auction at any time, even if bids have already been placed.
+You can cancel any **Scheduled** or **Running** auction at any time, even if bids have already been placed. You choose a reason each time you cancel, and it's saved in the auction's activity log.
+
+:::warning
+
+Cancellation is final and cannot be undone. Canceled auctions cannot be republished or edited. If you only need to stop bidding for a while, [pause the auction](/managing-auctions/pausing-auctions) instead.
+
+:::
 
 :::info
 
@@ -13,12 +19,11 @@ Canceling an auction takes effect immediately. Shoppers will see the auction as 
 
 ### What happens when an auction is canceled
 
-- The auction status changes to **Canceled** in the admin.
+- The auction status changes to **Canceled** in the admin, and the auction moves to the **Canceled** tab of the **Auctions** list.
+- The reason you selected is saved in the auction's [Activity log](/managing-auctions/activity-logs).
 - The auction page on the storefront updates immediately to show that it has been canceled.
 - Customers can no longer place bids.
 - The item is no longer available for purchase through the auction, even if a customer had already added it to their cart before the cancellation.
-
-![Canceled auction in the admin showing the Keep auction button on the Auction Details page](/img/docs/managing-auctions/canceling-auctions-1.png)
 
 ### Cancel an auction
 
@@ -26,46 +31,52 @@ Canceling an auction takes effect immediately. Shoppers will see the auction as 
 
 In the admin, go to the auction you want to stop and open its **Auction Details** page.
 
-#### 2. Cancel the auction
+#### 2. Select Cancel auction
 
-Cancel the auction from the details view. The auction is marked as **Canceled** immediately.
+Open **More actions** and select **Cancel auction**.
 
-#### 3. Confirm the storefront result
+#### 3. Select a reason
+
+The confirmation window explains that cancellation is final and asks you to select a reason. **Auction created in error** is selected by default, so choose the reason that fits.
+
+| Reason |
+|---|
+| Auction created in error |
+| Item withdrawn from sale |
+| Inventory no longer available |
+| Listing information requires correction |
+| Duplicate listing detected |
+| Technical or system issue |
+| Compliance or policy concerns |
+| Seller-requested cancellation |
+| Administrative cancellation |
+| Suspicious activity detected |
+| Other reason |
+
+#### 4. Confirm the cancellation
+
+Click **Cancel auction**. The auction is marked as **Canceled** immediately. To close the window without canceling, click **Keep auction**.
+
+#### 5. Confirm the storefront result
 
 On the storefront, customers will see the auction as canceled and will no longer be able to bid or complete a purchase for that auction item.
 
 ![Storefront view of a canceled auction showing the auction status as Canceled](/img/docs/managing-auctions/canceling-auctions-2.png)
 
-### Re-publish a canceled auction
+### Cancel several auctions at once
 
-If you want to make a canceled auction active again, you can re-publish it from the same auction record.
+In the **Auctions** list, select the auctions, then click **Set as canceled** in the bulk actions bar. The **Cancel 5 auctions?** window asks for one reason that's saved for all of them. Click **Cancel auctions** to confirm, or **Keep auctions** to go back. See [Bulk Actions](/managing-auctions/bulk-actions).
 
-#### 1. Open Auction Details
+You can also cancel an auction with a reason from the [Shopify product page](/products/product-auction-history).
 
-In the admin, open the canceled auction's **Auction Details** page.
+### Sell the item again after canceling
 
-#### 2. Click Keep Auction
-
-Select **Keep auction** to re-publish the auction.
-
-#### 3. Auction goes live again
-
-The auction becomes available on the storefront right away.
-
-:::note
-
-On the shopper side, the auction is re-published immediately after you click **Keep auction**.
-
-:::
-
-:::tip
-
-If shoppers were previously watching the auction, they can resume bidding as soon as the auction becomes active again.
-
-:::
+A canceled auction can't be republished. To offer the item again, relist it into a new or existing event. Canceled auctions can be relisted when the product still has available inventory. See [Relisting Auctions](/managing-auctions/relisting-auctions).
 
 ### Important behavior to know
 
 - Cancellation is available for both **Scheduled** and **Running** auctions.
 - Placed bids do not prevent cancellation.
-- Re-publishing restores access to the auction for shoppers as soon as it is active again.
+- A reason is saved with every cancellation.
+- Cancellation is final: a canceled auction can't be republished or edited, but it can be relisted.
+- Auctions can also be canceled automatically, for example when a product runs out of stock (depending on your [Auction automation](/automation/auction-automation) settings), or when a paused auction reaches the [Cancellation timeout](/managing-auctions/pausing-auctions#auto-cancel-paused-auctions).

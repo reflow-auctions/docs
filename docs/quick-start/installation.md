@@ -152,7 +152,6 @@ These don't use a free slot:
 - Creating events
 - Adding products
 - Saving auctions as **Draft**
-- Publishing the same auction again, for example after you cancel it and select **Keep auction**
 
 :::note
 
