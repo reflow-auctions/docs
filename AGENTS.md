@@ -47,7 +47,7 @@ Before you finish, run all three: `npm test`, `npm run check`, `npm run build`. 
 - ✓ **Videos:** `::youtube{#VIDEO_ID title="Title"}` on its own line, with an 11-character ID. Never `::youtube[Title]{#id}`: the editor escapes the brackets.
 - **Callouts:** `:::tip` / `note` / `info` / `warning` / `danger`, with the opening and closing `:::` on their own lines, blank lines inside, top level only (not inside lists).
 - ✓ **No Mantle references.** `heymantle.com` / `mantledocs.com` must not appear anywhere, including code comments.
-- ✓ **Releases:** file `releases/vX.Y.Z.md` with front matter `title: "vX.Y.Z"` (must equal the file name) and `date: YYYY-MM-DD`. Body headings only from: `## Features`, `## Improvements`, `## Fixes`, optionally with a suffix like `## Fixes (Admin app)`.
+- ✓ **Releases:** file `releases/vX.Y.Z.md` with front matter `title: "vX.Y.Z"` (must equal the file name) and `date: YYYY-MM-DD`. Body headings only from: `## Core features`, `## Features`, `## Improvements`, `## Fixes`, optionally with a suffix like `## Fixes (Admin app)`. `## Core features` is optional and comes first: one `### N. Title` per highlighted feature, a short paragraph ending with "– [Learn more](...)", and an image saved as `static/img/releases/vX.Y.Z-<n>.png`. Don't repeat a core feature under `## Features`.
 - **Never rename or move a doc file.** Its path is its public URL (`docs/settings/buyers-fee.md` → `/settings/buyers-fee`), and external links depend on it. If you must, add a redirect in `@docusaurus/plugin-client-redirects` in `docusaurus.config.js`.
 - **Images need real alt text** that describes the screenshot. Not "image" or "screenshot".
 - **Internal links** are site paths without the domain: `[Buyer's Fee](/settings/buyers-fee)`.
