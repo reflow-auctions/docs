@@ -137,6 +137,20 @@ The timeout starts when a paused auction begins blocking the event from closing:
 
 For example, with the default timeout of 24 hours, an event's estimated end time is Monday at 6 pm, and its last running auction ends at 8 pm. A paused auction in that event is canceled on Tuesday at about 8 pm, unless you resume or cancel it first.
 
+### Warning before auctions are canceled
+
+When the timeout starts, you receive a warning so you have time to resume or cancel the auctions yourself. For example, with the default timeout, you're warned about 24 hours before the auctions are canceled.
+
+The warning appears in the [Notification Center](/settings/notification-center) with a title such as **5 paused auctions will be canceled in 1 hour**. It names the event and up to three of the auctions, and shows the date and time when they'll be canceled.
+
+![Notification Center open on the Dashboard with a new notification saying 5 paused auctions will be canceled in 1 hour unless you resume them](/img/docs/managing-auctions/pausing-auctions-5.png)
+
+Select the notification to open the event with only those paused auctions listed. The **From notification** filter is applied to the list.
+
+The same warning is sent by email to your active **Email recipients** in **Settings** > **Notifications**. The email lists all the affected auctions and has a **Go to Paused auctions** link.
+
+You get a separate warning for each event, and for auctions in the same event that will be canceled at different times. If you change the **Cancellation timeout** while auctions are waiting to be canceled, you get a new warning with the updated time.
+
 ### What happens when a paused auction is auto-canceled
 
 - The auction status changes to **Canceled**, and it moves to the **Canceled** tab.

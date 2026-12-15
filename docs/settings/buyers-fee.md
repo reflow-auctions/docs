@@ -105,6 +105,7 @@ The buyer pays:
 - The fee product must exist in Shopify for the charge to work correctly
 - You can change the percentage or fixed amount later by returning to **Settings → Selling preferences**
 - If you rename the fee product in Shopify, the functionality still remains available
+- You can remove the fee from a single invoice without changing these settings. See [Remove the buyer's fee](/bidding-purchasing/invoices#remove-the-buyers-fee)
 
 ## Troubleshooting
 
@@ -124,6 +125,10 @@ Check that:
 ### Can I use only one fee type?
 
 Yes. You can use only a **percentage fee**, only a **fixed fee**, or both together.
+
+### Can I remove the Buyer’s fee for one customer?
+
+Yes, if you use [Auction Cart & Checkout](/bidding-purchasing/auction-cart-checkout). Open the customer's invoice and select **More actions > Remove buyer's fee**. See [Remove the buyer's fee](/bidding-purchasing/invoices#remove-the-buyers-fee).
 
 ### Can I change the Buyer’s Fee product name?
 

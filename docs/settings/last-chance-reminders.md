@@ -17,9 +17,9 @@ Last chance reminders are available for stores that use [Auction Cart & Checkout
 
 You choose how long before an invoice expires the reminder is sent, in hours or days. For example, if you send reminders **1 hour** before expiry and an invoice expires at 6:00 PM, the reminder is sent at 5:00 PM.
 
-- Each invoice gets **one** reminder at most.
+- Each invoice gets **one** reminder at most. If you [reopen an expired invoice](/bidding-purchasing/invoices#reopen-an-expired-invoice), it can get one more before its new deadline.
 - Reminders are sent only to open auction invoices that are still waiting for payment.
-- The invoice's expiry is based on your [invoice expiration time](/settings/checkout-settings#invoice-expiration-time), counted from when the invoice was created.
+- The invoice's expiry is based on your [invoice expiration time](/settings/checkout-settings#invoice-expiration-time), counted from when the invoice was created. A reopened invoice uses the new payment deadline you set instead.
 
 These invoices don't get a reminder:
 

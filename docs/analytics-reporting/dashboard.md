@@ -93,6 +93,18 @@ Use comparisons to spot trends, not just totals. A revenue total may look strong
 
 :::
 
+## What's new
+
+The **What's new** section at the bottom of the Dashboard highlights the main features from recent Reflow Auctions releases, with the newest release first. Features from the latest release have a **New** badge.
+
+![What's new section with three feature cards for pausing auctions, auto-canceling paused auctions and built-in product rules, each with a New badge and a Read the guide button](/img/docs/analytics-reporting/dashboard-4.png)
+
+- Click **Read the guide** to open the help page for a feature in a new tab.
+- If there are more cards than fit on the page, use the arrows next to the section title to see the rest.
+- To hide a card, point to it and click **×**. This hides it only for you. Other staff members still see it.
+
+The section isn't shown when there are no cards to display, and its cards can't be moved or resized with **Customize dashboard**.
+
 ## How to read comparisons
 
 When comparison is enabled, each summary card can show the change from the previous period. This helps you quickly identify shifts in performance across revenue, bidder participation, and sales activity.

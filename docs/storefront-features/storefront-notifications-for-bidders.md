@@ -71,11 +71,11 @@ Shows every recent notification in one place.
 
 #### Auctions
 
-Shows auction-related updates, such as Buy It Now price changes, auction endings, and bids that were outbid.
+Shows auction-related updates, such as Buy It Now price changes, paused and resumed auctions, auction endings, and bids that were outbid.
 
 #### Invoices
 
-Shows invoice activity, including new invoices, payment reminders, and invoices that were paid, expired, or cancelled.
+Shows invoice activity, including new invoices, payment reminders, invoice items that became unavailable or available again, and invoices that were paid, expired, or cancelled.
 
 #### Orders
 
@@ -90,9 +90,12 @@ Bidders may see notifications when:
 - Another bidder places a higher bid (**You've been outbid**)
 - The Buy It Now price of an auction changes
 - An auction or a group of auctions ends and winning bids are being determined
+- An auction is paused or resumed (**Auction paused**, **Auction resumed**)
 - An invoice is ready to pay
 - An invoice is still unpaid (**Payment reminder**)
 - An invoice is paid, expires, or is cancelled
+- An item in an open auction invoice can't be sold anymore (**Invoice item unavailable**)
+- An unavailable item is added back to the invoice (**Invoice item available again**)
 - A payment is complete and the item is theirs
 
 :::note
@@ -100,6 +103,14 @@ Bidders may see notifications when:
 If an invoice has expired or was cancelled, its notification says that payment is no longer available.
 
 :::
+
+#### Invoice item notifications
+
+These notifications tell bidders that the items they can pay for have changed. Each one names the item and the invoice, and bidders don't need to do anything for an item to be added back.
+
+![Auction Notifications page with an arrow pointing to an Invoice item available again notification, above an earlier Invoice item unavailable notification for the same item](/img/docs/storefront-features/storefront-notifications-for-bidders-6.png)
+
+To learn why items become unavailable and how to fix it, see [Unavailable items](/bidding-purchasing/invoices#unavailable-items).
 
 ## Auction Notifications page
 
@@ -114,7 +125,7 @@ The page is available on your store at `/apps/auctions/auction-notifications`. Y
 - A blue dot if the notification is unread
 - The item's image, or an icon when no image is available
 - A title, for example **You've been outbid**, and a short description, for example *Another bidder now has the highest bid on Green112.*
-- A link to the related item, such as **View auction**, **View invoice**, or **View order**
+- A link to the related item, such as **View auction**, **View invoice**, **View details**, or **View order**
 - How long ago it happened, for example **2h ago**
 - An actions menu (**…**) to mark the notification as read or unread
 

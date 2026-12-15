@@ -28,7 +28,7 @@ For example:
 
 :::note
 
-Changes to this setting also apply to invoices that are already open.
+Changes to this setting also apply to invoices that are already open, except [reopened invoices](/bidding-purchasing/invoices#reopen-an-expired-invoice), which keep the payment deadline you set when you reopened them.
 
 :::
 

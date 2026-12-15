@@ -16,7 +16,7 @@ description: "Get quick answers about Auction Cart, Buy It Now invoices, checkou
 Customers usually reach this flow from **My Auctions** or after using **Buy It Now** on an auction item. Inside the **Auction Cart**, they can review two main sections:
 
 - **Ready to pay** for invoices and item groups that can be checked out now
-- **Ending soon** for auctions they are currently leading that may soon move into checkout
+- **Active Auctions** for auctions they are currently leading that may soon move into checkout
 
 When a customer selects an invoice or item group, the right side of the page shows the item list, **Subtotal**, **Shipping**, **Fees**, **Taxes**, and the final **Total**. If the selection is payable, the customer can continue with **Checkout**.
 
@@ -34,17 +34,17 @@ Admins can add the **Auction Cart** page to the storefront from **Reflow Auction
 
 Customers may also access the **Auction Cart** after signing in and going to **My Auctions**, or after using **Buy It Now** and selecting **Add to Auction Cart**.
 
-### What is the difference between Ready to pay and Ending soon?
+### What is the difference between Ready to pay and Active Auctions?
 
 **Ready to pay** contains invoices that are already available for payment.
 
-**Ending soon** shows item groups the customer is currently leading. These are visible for reference, but they are not final proof of the auction outcome.
+**Active Auctions** shows item groups the customer is currently leading. These are visible for reference, but they are not final proof of the auction outcome.
 
 ### Why does one section show an invoice and another show an item group?
 
-Invoices in **Ready to pay** represent purchases that are already payable. Groups in **Ending soon** represent auctions that are still active or close to closing.
+Invoices in **Ready to pay** represent purchases that are already payable. Groups in **Active Auctions** represent auctions that are still active or close to closing.
 
-In other words, **Ready to pay** is for checkout now, while **Ending soon** is for items that may move into checkout if the customer remains the winner when bidding fully ends.
+In other words, **Ready to pay** is for checkout now, while **Active Auctions** is for items that may move into checkout if the customer remains the winner when bidding fully ends.
 
 ### What happens when a customer clicks Checkout?
 
@@ -52,19 +52,32 @@ After selecting a payable invoice, the customer clicks **Checkout** and continue
 
 This keeps the auction payment flow closer to a normal storefront purchase instead of sending the customer through a separate draft-order-only experience.
 
-### What does 'Unavailable items are not included in checkout' mean?
+### What happens if an item in an invoice becomes unavailable?
 
-This message appears when one or more items in a payable group are no longer available. In the invoice list, the unavailable line may show **Item is no longer available**.
+An item can become unavailable while the invoice is waiting for payment, for example because its product is out of stock or was set to **Draft** in Shopify. The customer isn't charged for it and can still check out with the remaining items. If none of the items are available, the customer can't check out.
 
-When this happens, checkout continues only with the remaining available items. The **Total** updates to reflect the items that can still be purchased.
+What the customer sees depends on the type of invoice:
+
+| Invoice | What the customer sees |
+|---|---|
+| **Auction invoice** | The item is marked **Currently unavailable**, and a message says it isn't included in the total and will be added back if it becomes available again. |
+| **Buy It Now invoice** | The item is marked **Item is no longer available**, with the message **Unavailable items are not included in checkout.** |
+
+![Auction Cart with an auction invoice selected, showing a message that 1 item is currently unavailable and isn't included in the total, and the item marked Currently unavailable](/img/docs/bidding-purchasing/auction-cart-checkout-common-questions-1.png)
+
+### Can an unavailable item come back to the invoice?
+
+Yes, for auction invoices that are still open. If the item was out of stock, in draft or archived, it's added back automatically after you fix the problem in Shopify. The **Total** then includes it again. See [Unavailable items](/bidding-purchasing/invoices#unavailable-items).
 
 ### Can customers remove an unavailable item themselves?
 
-Yes. In the invoice view, customers may see a delete icon next to an item. If an item is no longer available, removing it helps clean up the invoice before checkout.
+Only from a **Buy It Now invoice**, by clicking the delete icon next to the item.
+
+Customers can't remove items from an auction invoice. If an unavailable item won't be sold, you can [remove it from the invoice](/bidding-purchasing/invoices#remove-items-from-an-invoice) in the app.
 
 ### Why doesn't every item show a Checkout button?
 
-Only selections that are ready for payment show the blue **Checkout** button. Items in **Ending soon** may instead show an inactive state such as **Estimated checkout in** with a countdown, because the auction is not finished yet.
+Only selections that are ready for payment show the **Checkout** button. Items in **Active Auctions** may instead show an inactive state such as **Estimated checkout in** with a countdown, because the auction is not finished yet.
 
 ### What does 'Estimated checkout in' mean?
 
@@ -150,7 +163,7 @@ The customer signs in and opens **My Auctions**.
 
 #### 2. Review Auction Cart
 
-They open the **Auction Cart** and look through **Ready to pay** or **Ending soon**.
+They open the **Auction Cart** and look through **Ready to pay** or **Active Auctions**.
 
 #### 3. Select an invoice
 

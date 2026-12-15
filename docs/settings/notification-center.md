@@ -51,11 +51,17 @@ Each notification gives you the information you need to understand what happened
 
 ### Release updates
 
-You can receive app release update notifications directly in the Admin App. These updates help you stay aware of new features, improvements, and important changes.
+You can receive app release update notifications directly in the Admin App. These updates help you stay aware of new features, improvements, and important changes. The main features are also highlighted in [What's new](/analytics-reporting/dashboard#whats-new) on the Dashboard.
 
 ### Paused and auto-canceled auctions
 
-The Notification Center shows **Auction paused** when auctions are paused, and **Paused auction automatically canceled** when a paused auction was canceled after the **Cancellation timeout**. Each notification lists the affected auctions. See [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions).
+The Notification Center shows these notifications about paused auctions:
+
+- **Auction paused**: auctions were paused.
+- **Paused auctions will be canceled**: paused auctions are keeping an event open and will be canceled automatically. The title shows how many auctions are affected and how much time was left when the notification was sent, for example **5 paused auctions will be canceled in 1 hour**. Select it to open those auctions. See [Warning before auctions are canceled](/managing-auctions/pausing-auctions#warning-before-auctions-are-canceled).
+- **Paused auction automatically canceled**: a paused auction was canceled after the **Cancellation timeout**.
+
+To learn more, see [Pausing and Resuming Auctions](/managing-auctions/pausing-auctions).
 
 ### Subscription limit warnings
 
