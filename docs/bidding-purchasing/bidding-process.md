@@ -72,6 +72,20 @@ A proxy bid does **not** automatically jump to the full maximum amount right awa
 
 :::
 
+### Bidding when you're already the highest bidder
+
+A customer who is already winning an auction can still raise their own bid. To prevent doing this by accident, the bid window asks them to confirm first.
+
+![Confirm bid window for a customer who is already the highest bidder, shown with the confirmation checkbox cleared and the Confirm button grayed out, then with the checkbox selected and the Confirm button active](/img/docs/bidding-purchasing/bidding-process-5.png)
+
+- The customer selects a checkbox before they can place the bid:
+  - **Straight bid**: *I understand I'm already the highest bidder and want to raise my bid*
+  - **Proxy bid**: *I understand I'm already the highest bidder and want to raise my maximum proxy bid*
+- **Confirm** places the bid. If the checkbox isn't selected, the bid isn't placed and the checkbox is marked **Required**.
+- **Cancel** closes the window without bidding.
+
+Customers who aren't the highest bidder don't see this checkbox. The confirmation is always on, so there's nothing to set up.
+
 ### What customers can expect during live bidding
 
 - The current bid updates in real time as bids are accepted.
@@ -116,6 +130,10 @@ No. A proxy bid only increases as needed to keep the customer in the lead, up to
 ### Can a customer be outbid after placing a proxy bid?
 
 Yes. If another bidder places a bid above the proxy bidder’s maximum, the proxy bidder will be outbid.
+
+### Can a customer bid against themselves?
+
+Yes, but only on purpose. If they're already the highest bidder, they must confirm that they want to raise their bid. See [Bidding when you're already the highest bidder](#bidding-when-youre-already-the-highest-bidder).
 
 ### Does the auction always end at the scheduled time?
 

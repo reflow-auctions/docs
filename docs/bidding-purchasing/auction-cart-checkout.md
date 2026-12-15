@@ -17,7 +17,7 @@ When **Auction Cart & Checkout** is enabled, eligible purchases are collected in
 
 - **Auction wins** can be grouped into invoices and paid through Shopify checkout.
 - **Buy It Now purchases** can be added to the Auction Cart and completed through the same checkout flow.
-- **Ending soon** items help customers keep track of auctions they are currently leading.
+- **Active Auctions** items help customers keep track of auctions they are currently leading.
 
 ## How the Auction Cart works
 
@@ -27,7 +27,7 @@ The Auction Cart is the customer-facing area where buyers review items related t
 
 This section shows invoices or item groups that are already available for checkout. Customers can review totals and open the invoice they want to pay.
 
-### Ending soon
+### Active Auctions
 
 This section shows auctions the customer is currently leading that are close to ending. It helps buyers understand what may soon move into their Auction Cart if they win.
 
